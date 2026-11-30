@@ -1,11 +1,29 @@
-size_t	ft_strlcpy(char *dst, const char *src, size_t size)
+size_t	ft_strlen(const char *src)
 {
+	size_t	i;
 
+	i = 0;
+	while (src[i] != '\0')
+	{
+		i++;
+	}
+	return (i);
 }
 
-int	main()
+size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 {
-	char dst[5];
-	const char src[] = "merhaba dünya";
-	size_t size = 4;
+	size_t	i;
+
+	i = 0;
+	if (size == 0)
+	{
+		return (ft_strlen(src));
+	}
+	while (size - 1 > i && src[i] != '\0')
+	{
+		dst[i] = src[i];
+		i++;
+	}
+	dst[i] = '\0';
+	return (ft_strlen(src));
 }
