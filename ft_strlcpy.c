@@ -1,14 +1,6 @@
-size_t	ft_strlen(const char *src)
-{
-	size_t	i;
+#include "libft.h"
 
-	i = 0;
-	while (src[i] != '\0')
-	{
-		i++;
-	}
-	return (i);
-}
+size_t	ft_strlen(const char *src);
 
 size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 {
