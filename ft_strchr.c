@@ -17,10 +17,3 @@ char	*ft_strchr(const char *s, int c)
 	}
 	return (NULL);
 }
-
-int	main()
-{
-	const char *s = "merhaba";
-	int a = 'e';
-	ft_strchr(s, a);
-}
