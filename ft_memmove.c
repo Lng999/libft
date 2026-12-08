@@ -7,8 +7,8 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	const unsigned char	*str1;
 
 	i = 0;
-	str = dest;
-	str1 = src;
+	str = (unsigned char *)dest;
+	str1 = (const unsigned char *)src;
 	if (str > str1)
 	{
 		while (n > 0)
