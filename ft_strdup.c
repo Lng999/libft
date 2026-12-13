@@ -5,11 +5,7 @@ char	*ft_strdup(const char *s)
 	char	*str;
 	size_t	i;
 
-	i = 0;
-	while (s[i] != '\0')
-	{
-		i++;
-	}
+	i = ft_strlen(s);
 	str = malloc(sizeof(char) * (i + 1));
 	i = 0;
 	while (s[i] != '\0')

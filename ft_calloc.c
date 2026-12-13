@@ -3,22 +3,19 @@
 void	*ft_calloc(size_t nmemb, size_t size)
 {
 	void	*ptr;
-	size_t	total;
 
 	if (nmemb != 0 && size > (size_t)-1 / nmemb)
 	{
 		return (NULL);
 	}
-	total = nmemb * size;
-	if (total == 0)
+	if (nmemb == 0 || size == 0)
 	{
-		total = 1;
+		return (malloc(1));
 	}
-	ptr = malloc(total);
-	if (ptr == NULL)
+	ptr = malloc(nmemb * size);
+	if (ptr != NULL)
 	{
-		return (NULL);
+		ft_bzero(ptr, nmemb * size);
 	}
-	ft_bzero(ptr, total);
 	return (ptr);
 }
