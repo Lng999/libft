@@ -5,9 +5,9 @@ static int	int_len(long n)
 	long	len;
 
 	len = 0;
-	if (n == 0)
+	if (n <= 0)
 	{
-		return (1);
+		len = 1;
 	}
 	while (n != 0)
 	{

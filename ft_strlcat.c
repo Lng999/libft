@@ -2,27 +2,26 @@
 
 size_t	ft_strlcat(char *dst, const char *src, size_t size)
 {
-	size_t	i;
-	size_t	j;
 	size_t	src_len;
+	size_t	dest_len;
+	size_t	i;
 
 	i = 0;
-	j = 0;
-	while (dst[i] != '\0' && i < size)
-		i++;
-	while (src[j] != '\0')
-		j++;
-	src_len = j;
-	if (size <= i)
+	dest_len = 0;
+	src_len = ft_strlen(src);
+	while (dest_len < size && dst[dest_len] != '\0')
+	{
+		dest_len++;
+	}
+	if (dest_len >= size)
 	{
 		return (size + src_len);
 	}
-	j = 0;
-	while (src[j] != '\0' && i + j < size - 1)
+	while (src[i] != '\0' && dest_len + i < size - 1)
 	{
-		dst[i + j] = src[j];
-		j++;
+		dst[dest_len + i] = src[i];
+		i++;
 	}
-	dst[i + j] = '\0';
-	return (i + src_len);
+	dst[dest_len + i] = '\0';
+	return (dest_len + src_len);
 }
