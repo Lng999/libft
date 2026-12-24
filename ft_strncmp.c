@@ -13,9 +13,5 @@ int	ft_strncmp(const char *s1, const char *s2, size_t n)
 		}
 		i++;
 	}
-	if (n == 0)
-	{
-		return (0);
-	}
 	return (0);
 }

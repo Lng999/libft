@@ -7,6 +7,10 @@ char	*ft_strdup(const char *s)
 
 	i = ft_strlen(s);
 	str = malloc(sizeof(char) * (i + 1));
+	if (str == NULL)
+	{
+		return (NULL);
+	}
 	i = 0;
 	while (s[i] != '\0')
 	{
